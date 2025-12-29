@@ -6,7 +6,7 @@
 
 \\\ash
 # Cloner
-git clone https://github.com/VOTRE_USERNAME/equine-management.git
+git clone https://github.com/Vince69140/equine-management.git
 cd equine-management
 
 # Configurer
@@ -26,4 +26,5 @@ docker-compose up -d
 ## 📝 License
 
 MIT
+
 
